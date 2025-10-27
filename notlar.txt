@@ -1,1 +1,3 @@
 Bu benim ilk Git dosyam.
+
+Yeni bir özellik geliştiriliyor.
